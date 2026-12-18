@@ -1,8 +1,8 @@
  /*************************************************
    Artur J. Lemonte - UFRN <artur.lemonte@ufrn.br>         
    DATA: July 27, 2026                 
-   LAST MODIFICATION: Nov 13, 2026
-   TIME: 08:30                         
+   LAST MODIFICATION: Dec 18, 2026
+   TIME: 09:53                         
  *************************************************/
  /*----------------------------------------------*/
  /* HELP ON LINE Ox: https://oxlang.dev/doc/ox/  */
@@ -223,7 +223,7 @@
    mOmegagb = 0.5 * mOmega1gb + 0.25 * mOmega2gb + (1 / 2.0) * mOmega3gb;
    
    mOmega1gg = S' * mSigma3 * ( (-mM4bg + mSigma * mM6bg) * mZbeta_diag
-               + mSigma * mZgama_diag * (2.0 * mM1gg - mM2gg + mM3gg) ) * S;
+               + mSigma * mZgama_diag * (2.0 * mM1gg - mM2gg + mM6gg) ) * S;
    mOmega2gg = -S' * mSigma2 * mM8bg * (mZbeta .* mZbeta) * (3.0 * mSigma * mM8bg + 2.0 * mM9bg) * mSigma * S  
                + S' * mSigma3 * ( mM4gg * (mZgama .* mZgama) * (3.0 * mM4gg + 10.0 * mM5gg)  
                + 6.0 * mM5gg * (mZgama .* mZgama) * mM5gg ) * mSigma3 * S;

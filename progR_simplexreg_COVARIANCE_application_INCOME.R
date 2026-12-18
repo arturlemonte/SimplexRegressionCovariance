@@ -1,8 +1,8 @@
  ###################################
  ## Artur J. Lemonte - UFRN			
  ## DATA: July 27, 2026					
- ## LAST MODIFICATION: Nov 14, 2026
- ## TIME: 08:09								
+ ## LAST MODIFICATION: Dec 18, 2026
+ ## TIME: 09:58								
  ###################################
  
  rm(list=ls(all=T))
@@ -203,7 +203,7 @@
                  t(S)%*%mSigma2%*%mM3bg%*%diag(c(mZbeta%*%mZbeta.diag%*%mM5bb%*%mSigma%*%matrix(1,n,1)))%*%X
    mOmegagb <- (1/2)*mOmega1gb + (1/4)*mOmega2gb + (itau2/2)*mOmega3gb
    mOmega1gg <- t(S)%*%mSigma3%*%( (-itau1*mM4bg + mSigma%*%mM6bg)%*%mZbeta.diag +
-                  mSigma%*%mZgama.diag%*%(2*itau1*mM1gg - itau1*mM2gg + mM3gg) )%*%S
+                  mSigma%*%mZgama.diag%*%(2*itau1*mM1gg - itau1*mM2gg + mM6gg) )%*%S
    mOmega2gg <- -t(S)%*%mSigma2%*%mM8bg%*%(mZbeta*mZbeta)%*%(3 * mSigma%*%mM8bg + 2 * mM9bg)%*%mSigma%*%S + 
                  t(S)%*%mSigma3%*%( mM4gg%*%(mZgama*mZgama)%*%(3 * mM4gg + 10 * mM5gg) + 
                  6 * mM5gg%*%(mZgama*mZgama)%*%mM5gg )%*%mSigma3%*%S
